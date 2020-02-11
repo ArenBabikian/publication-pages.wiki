@@ -1,4 +1,18 @@
+# Reference
+This is the publication page for:
+```bib
+@inproceedings {ViatraSolver,
+	author = {Aren Babikian and Oszk{\'a}r Semer{\'a}th and D{\'a}niel Varr{\'o}}
+	title = {Automated Generation of Consistent Graph Models with First-Order Logic Theorem Provers},
+	booktitle = {23rd International Conference on Fundamental Approaches to Software Engineering (FASE 2020)},
+	year = {2020},
+	month = {4}
+}
+```
+
 # Implementation
+The implementation of my research is done on the [Vampire-ArenB](https://github.com/viatra/VIATRA-Generator/tree/Vampire-ArenB) branch of the VIATRA Model Generator Porject.
+
 Sample TPTP files used to generate models of various sizes (specified in the file names) are gathered [here](https://github.com/ArenBabikian/publication-pages/tree/master/2020-FASE/GeneratedTPTPfiles). These files are generated automatically as described in our paper.
 
 # Theorem Prover Outputs
