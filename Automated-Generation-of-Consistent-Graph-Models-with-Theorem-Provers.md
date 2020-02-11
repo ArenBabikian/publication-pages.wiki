@@ -11,7 +11,7 @@ This is the publication page for:
 ```
 
 ## Implementation
-The implementation of my research is done on the [Vampire-ArenB](https://github.com/viatra/VIATRA-Generator/tree/Vampire-ArenB) branch of the VIATRA Model Generator Porject.
+The implementation of my research is done on the Vampire-ArenB branch of the [VIATRA Model Generator](https://github.com/viatra/VIATRA-Generator/tree/Vampire-ArenB)  project.
 
 Sample TPTP files used to generate models of various sizes (specified in the file names) are gathered [here](https://github.com/ArenBabikian/publication-pages/tree/master/2020-FASE/GeneratedTPTPfiles). These files are generated automatically as described in our paper.
 
