@@ -1,7 +1,7 @@
 # Reference
 This is the publication page for:
 ```bib
-@inproceedings {ViatraSolver,
+@inproceedings {TPTPGraphGeneration,
 	author = {Aren Babikian and Oszk{\'a}r Semer{\'a}th and D{\'a}niel Varr{\'o}}
 	title = {Automated Generation of Consistent Graph Models with First-Order Logic Theorem Provers},
 	booktitle = {23rd International Conference on Fundamental Approaches to Software Engineering (FASE 2020)},
