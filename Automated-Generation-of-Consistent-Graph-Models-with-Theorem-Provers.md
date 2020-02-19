@@ -1,4 +1,4 @@
-# Reference
+## Reference
 This is the publication page for:
 ```bib
 @inproceedings {TPTPGraphGeneration,
@@ -15,7 +15,7 @@ The implementation of my research is done on the Vampire-ArenB branch of the [VI
 
 Sample TPTP files used to generate models of various sizes (specified in the file names) are gathered [here](https://github.com/ArenBabikian/publication-pages/tree/master/2020-FASE/GeneratedTPTPfiles). These files are generated automatically as described in our paper.
 
-## Running the THeorem Provers
+## Running the Theorem Provers
 
 
 ## Theorem Prover Outputs
